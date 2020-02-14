@@ -7,10 +7,10 @@
 ***
 
 ### Controls: 
-* Move: Arrow keys
-* Punch: Z
-* Kick: X
-* Jump: Space
-* Duck: Shift
+* **Move:** Arrow keys
+* **Punch:** Z
+* **Kick:** X
+* **Jump:** Space
+* **Duck:** Shift
 
 ***
