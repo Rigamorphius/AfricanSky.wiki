@@ -1,6 +1,6 @@
 ## Tino
-* 
-* 
+* Fixed Camera so it doesn't go out of level bounds.
+* Added comments to code as well as Implemented animations and movement for player and enemy
 * 
 ***
 ## Charlie
