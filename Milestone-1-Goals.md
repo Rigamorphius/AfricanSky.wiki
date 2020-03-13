@@ -1,4 +1,4 @@
-##Milestone 1 goals
+## Milestone 1 goals
 * basic menu UI
 * player can die and lose
 * player can defeat enemies
