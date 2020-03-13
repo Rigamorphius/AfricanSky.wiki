@@ -5,3 +5,5 @@
 * Add a tutorial that can add narrative and game direction
 * Add feedback to game for further direction! Design 
 * Create and implement art assets to game
+
+* art goals?
