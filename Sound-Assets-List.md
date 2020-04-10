@@ -4,7 +4,6 @@
 
 * Length of gameplay: ~10-15 minutes
 
-
 # Sounds/Music
 
 ## Player Sounds
@@ -24,7 +23,7 @@
 * Life up
 * Lose life
 
-##Music
+## Music
 * Game over
 * Main menu
 * Win/stage complete
