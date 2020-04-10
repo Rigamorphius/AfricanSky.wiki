@@ -14,7 +14,7 @@
 * Player can lose a life from falling into pit
 
 ## Death & Game Over / Win State
--[-] Player loses 3 lives, game over!
+- [] Player loses 3 lives, game over!
 * On game over, restart from beginning
 * Player wins by getting to the end - exit door
 * After winning, player gets to view their run stats (time played)
