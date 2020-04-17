@@ -6,11 +6,10 @@
 
 ***
 
-### Controls: 
-* **Move:** Arrow keys
-* **Punch:** Z
-* **Kick:** X
-* **Jump:** Space
-* **Duck:** Shift
+### Credits 
+* **Lead Programmer:** Andrew Feagley
+* **Lead Designer:** Tino Rusike
+* **Producer/Project Manager:** Charlie Phillips
+* **Artist:** 
 
 ***
