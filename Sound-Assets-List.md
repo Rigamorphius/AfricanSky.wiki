@@ -28,7 +28,7 @@
 * Main menu
 * Win/stage complete
 * Level/in-game
-* Boss music - maybe
+* Boss music
 
 ## Stage sounds
 * Collect health pack 
