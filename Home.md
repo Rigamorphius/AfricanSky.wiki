@@ -10,6 +10,11 @@
 * **Lead Programmer:** Andrew Feagley
 * **Lead Designer:** Tino Rusike
 * **Producer/Project Manager:** Charlie Phillips
-* **Artist:** 
+* **Artist:** Mohamed
+* **Artist:** Meaghan
+* **Animator:** David N
+* **Sound Designer:** Adrian
+* **Composer:** 
+* **QA Tester:** Jacob
 
 ***
