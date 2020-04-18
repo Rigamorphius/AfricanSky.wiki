@@ -1,5 +1,5 @@
 ### Game Overview
-* **Game name:** TBD
+* **Game Name:** African Sky
 * **Genre:** Beat 'em up
 * **Engine:** Unity 2019.2.17f1
 * **Platform:** Windows PC
