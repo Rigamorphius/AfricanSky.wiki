@@ -14,8 +14,6 @@
 * **Artist:** Meaghan
 * **Animator:** David N
 * **Sound Designer:** Adrian
-* **Composer:** 
 * **QA Tester:** Jacob Darmata
-* **QA Tester:** Jacob
 
 ***
