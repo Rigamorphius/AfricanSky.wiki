@@ -5,7 +5,7 @@
 * Nature Parallax Background - https://raventale.itch.io/parallax-background
 * 2D Knight Sprite Sheets - https://free-game-assets.itch.io/free-2d-knight-sprite-sheets
 
-##Music
+## Music
 * At The Shore, Kevin MacLeod - https://www.youtube.com/watch?v=z2Oh4HFsMjU&feature=youtu.be
 * Tafi Maradi no voice, Kevin MacLeod - https://www.youtube.com/watch?v=4aHQdteR-aA&feature=youtu.be
 
